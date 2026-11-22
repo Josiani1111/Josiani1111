@@ -1,4 +1,4 @@
-# 👩‍💻 Olá, eu sou Josiani Oliveira!
+#  Olá, eu sou Josiani Oliveira!
 
 **Desenvolvedora Júnior | Python | FastAPI | SQL | APIs REST | Git/GitHub**
 
@@ -10,24 +10,24 @@ Este GitHub reúne meus projetos, estudos e minha evolução como desenvolvedora
 
 ---
 
-## 🛠️ Tecnologias e conhecimentos
+##  Tecnologias e conhecimentos
 
 **Backend e desenvolvimento**
-- 🐍 Python
-- ⚡ FastAPI
-- 🔗 APIs REST
-- 🗄️ SQL e SQLite
-- 🧪 Testes automatizados
+-  Python
+-  FastAPI
+-  APIs REST
+-  SQL e SQLite
+-  Testes automatizados
 
 **Web**
-- 🌐 HTML5
-- 🎨 CSS3
-- ⚡ JavaScript
+-  HTML5
+-  CSS3
+-  JavaScript
 
 **Ferramentas**
-- 🔧 Git
-- 🐙 GitHub
-- 💻 VS Code
+-  Git
+-  GitHub
+-  VS Code
 
 **Outros conhecimentos**
 - Automação de processos
@@ -38,9 +38,9 @@ Este GitHub reúne meus projetos, estudos e minha evolução como desenvolvedora
 
 ---
 
-## 🚀 Projetos em destaque
+##  Projetos em destaque
 
-### 📦 Controle de Estoque API
+###  Controle de Estoque API
 
 API REST desenvolvida com **Python e FastAPI** para gerenciamento de produtos.
 
