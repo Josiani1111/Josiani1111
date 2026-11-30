@@ -1,140 +1,163 @@
-#  Olá, eu sou Josiani Oliveira!
+# Hi, I'm Josiani Oliveira! 
 
-**Desenvolvedora Júnior | Python | FastAPI | SQL | APIs REST | Git/GitHub**
+**Junior Software Developer | Python | TypeScript | SQL | REST APIs | QA & Automated Testing**
 
-🎓 Estudante do último ano de **Análise e Desenvolvimento de Sistemas**, em transição de carreira para a área de Tecnologia.
+##  About Me
 
-Tenho experiência profissional, perfil analítico e foco em organização, resolução de problemas e melhoria de processos. Atualmente, venho direcionando essa experiência para o desenvolvimento de software, construindo projetos práticos com **Python, APIs, bancos de dados e automação**.
+I am a final-year Systems Analysis and Development student with practical experience in IT support, software development, databases, APIs, and automated testing.
 
-Este GitHub reúne meus projetos, estudos e minha evolução como desenvolvedora.
+I also bring approximately 20 years of professional experience in Production Planning and Control (PPC), Procurement, Inventory Management, Cost Analysis, and Manufacturing Operations.
+
+My goal is to combine my business experience with technology to develop efficient, reliable, and scalable software solutions.
+
+I am open to junior technology opportunities in Brazil and internationally.
+
+##  Technical Skills
+
+**Programming Languages**
+- Python
+- TypeScript
+- JavaScript
+- SQL
+- HTML5
+- CSS3
+
+**Backend & Databases**
+- FastAPI
+- REST APIs
+- SQLite
+- SQL Server
+- Pydantic
+- Swagger / OpenAPI
+- CRUD Operations
+
+**Quality Assurance & Testing**
+- Pytest
+- Unittest
+- Node.js Test Runner
+- Unit Testing
+- API Testing
+- Test Coverage
+- Data Validation
+
+**Tools & Automation**
+- Git
+- GitHub
+- GitHub Actions
+- VS Code
+- Pandas
+- OpenPyXL
+- Clean Code Practices
+
+##  Featured Projects
+
+### TechFlow Enterprise
+
+REST API for IT service management, developed with Python and FastAPI.
+
+- 19 automated tests
+- 100% line coverage
+- CI with GitHub Actions
+- API documentation
+- Data validation
+
+**Technologies:** Python, FastAPI, Pytest, GitHub Actions.
+
+[View Project](https://github.com/Josiani1111/techflow-enterprise)
+
+### Inventory Management API
+
+REST API for product and inventory management.
+
+- Product registration
+- CRUD operations
+- Data validation
+- HTTP error handling
+- SQLite database
+- Swagger documentation
+
+**Technologies:** Python, FastAPI, SQLite, Pydantic.
+
+[View Project](https://github.com/Josiani1111/controle-estoque-api)
+
+### Report Automation
+
+Automated spreadsheet processing, data analysis, and report generation.
+
+**Technologies:** Python, Pandas, OpenPyXL, Pytest.
+
+[View Project](https://github.com/Josiani1111/automacao-relatorios)
+
+### IT HelpDesk System
+
+Web application for technical support ticket management.
+
+- Ticket registration
+- Priority and status management
+- CRUD operations
+- Database integration
+
+**Technologies:** Python, FastAPI, SQLite, HTML, CSS, JavaScript.
+
+[View Project](https://github.com/Josiani1111/helpdesk-ti)
+
+### Quick Filler Challenge
+
+Application for PDF document processing, information extraction, OCR, and spreadsheet generation.
+
+**Technologies:** Python, FastAPI, PyMuPDF, PyTesseract, OpenPyXL.
+
+[View Project](https://github.com/Josiani1111/desafio-quick-filler)
+
+### Customer Management System
+
+Customer registration system with CRUD operations, database integration, data validation, and automated testing.
+
+**Technologies:** Python, SQLite, SQL, Unittest.
+
+[View Project](https://github.com/Josiani1111/novo_desafio)
+
+### ITGC — IT Audit Project
+
+Practical project focused on IT general controls, automated validation, and audit reporting.
+
+**Technologies:** Python, Pytest, OpenPyXL.
+
+[View Project](https://github.com/Josiani1111/projeto-itgc-auditoria-ti)
+
+## 📈 Professional Background
+
+- Production Planning and Control
+- Procurement and Purchasing
+- Inventory Management
+- Supply Chain
+- Cost Analysis
+- Process Improvement
+- Manufacturing Operations
+- IT Support and Troubleshooting
+
+## 📚 Currently Learning
+
+- Advanced TypeScript
+- React
+- Node.js
+- Software Architecture
+- SOLID Principles
+- Design Patterns
+- Cloud Computing and AWS
+
+## 🌎 Languages
+
+- Portuguese — Native
+- Spanish — Advanced
+- English — Basic to Intermediate (currently improving)
+
+## 📫 Contact
+
+- Email: oliveira.josiani@gmail.com
+- GitHub: [Josiani1111](https://github.com/Josiani1111)
+- Portfolio: [Professional Portfolio Repository](https://github.com/Josiani1111/portfolioJosiani)
 
 ---
 
-##  Tecnologias e conhecimentos
-
-**Backend e desenvolvimento**
--  Python
--  FastAPI
--  APIs REST
--  SQL e SQLite
--  Testes automatizados
-
-**Web**
--  HTML5
--  CSS3
--  JavaScript
-
-**Ferramentas**
--  Git
--  GitHub
--  VS Code
-
-**Outros conhecimentos**
-- Automação de processos
-- CRUD
-- Bancos de dados
-- Validação de dados
-- Documentação de APIs com Swagger/OpenAPI
-
----
-
-##  Projetos em destaque
-
-###  Controle de Estoque API
-
-API REST desenvolvida com **Python e FastAPI** para gerenciamento de produtos.
-
-**Principais recursos:**
-- Cadastro de produtos
-- Consulta por ID
-- Listagem de produtos
-- Atualização
-- Exclusão
-- Validação de dados
-- Tratamento de erros HTTP
-- Banco de dados SQLite
-- Documentação Swagger/OpenAPI
-
-**Tecnologias:** Python, FastAPI, SQLite, Pydantic, Uvicorn.
-
-👉 [Ver projeto](https://github.com/Josiani1111/controle-estoque-api)
-
----
-
-### 📊 Automação de Relatórios
-
-Projeto desenvolvido em Python para automatizar a leitura, análise e geração de relatórios a partir de planilhas.
-
-**Tecnologias:** Python, Pandas e OpenPyXL.
-
-👉 [Ver projeto](https://github.com/Josiani1111/automacao-relatorios)
-
----
-
-### 🎫 HelpDesk TI
-
-Aplicação web desenvolvida para gerenciamento de chamados de suporte técnico.
-
-**Principais recursos:**
-- Cadastro de chamados
-- Controle de prioridade
-- Controle de status
-- Operações CRUD
-- Banco de dados SQLite
-- API com FastAPI
-
-**Tecnologias:** Python, FastAPI, SQLite, HTML, CSS e JavaScript.
-
-👉 [Ver projeto](https://github.com/Josiani1111/helpdesk-ti)
-
----
-
-### 📄 Desafio Quick Filler
-
-Aplicação desenvolvida com Python e FastAPI para processamento e extração de informações de documentos PDF.
-
-**Tecnologias:** Python, FastAPI, PDF, OCR, PyMuPDF, PyTesseract e OpenPyXL.
-
-👉 [Ver projeto](https://github.com/Josiani1111/desafio-quick-filler)
-
----
-
-### 👥 Sistema de Cadastro de Clientes
-
-Aplicação em Python para gerenciamento de clientes utilizando operações CRUD, SQLite, validações e testes automatizados.
-
-**Tecnologias:** Python, SQLite, SQL e unittest.
-
-👉 [Ver projeto](https://github.com/Josiani1111/novo_desafio)
-
----
-
-## 📚 Atualmente desenvolvendo
-
-- Desenvolvimento de APIs REST
-- Python e FastAPI
-- Banco de dados e SQL
-- Automação de processos
-- Testes automatizados
-- Boas práticas de desenvolvimento
-- Git e GitHub
-
----
-
-## 🎯 Objetivo profissional
-
-Busco uma oportunidade como **Desenvolvedora Júnior**, especialmente em posições relacionadas a **Python, desenvolvimento de APIs, backend, automação ou desenvolvimento de sistemas**.
-
-Quero aplicar meus conhecimentos técnicos em projetos reais, continuar evoluindo profissionalmente e contribuir com minha experiência, organização, capacidade analítica e resolução de problemas.
-
----
-
-## 🔗 Vamos nos conectar?
-
-💼 **LinkedIn:** [Josiani Oliveira](https://www.linkedin.com/in/josiani-oliveira-9b0550203/)
-
-🐙 **GitHub:** [@Josiani1111](https://github.com/Josiani1111)
-
----
-
-⭐ Obrigada por visitar meu perfil!
+**Combining business experience, analytical thinking, and technology to solve real-world problems.**
