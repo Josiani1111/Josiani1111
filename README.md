@@ -84,6 +84,8 @@ Industrial ERP system under development, combining 20 years of experience in Pro
 [View Project](https://github.com/Josiani1111/smart-industry-erp)
 
 ---
+### Inventory Management System — TypeScript
+
 Inventory management system combining software development with real-world experience in production planning, procurement, and inventory control.
 
 - 35 automated tests
