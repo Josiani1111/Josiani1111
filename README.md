@@ -63,7 +63,8 @@ I am open to junior technology opportunities in Brazil and internationally.
 
 ## Featured Projects
 
-### Inventory Management System — TypeScript
+## Featured Projects
+
 ### Smart Industry ERP
 
 Industrial ERP system under development, combining 20 years of experience in Production Planning and Control (PPC) and Procurement with modern Software Engineering practices.
