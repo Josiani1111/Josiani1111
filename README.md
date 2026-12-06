@@ -64,7 +64,27 @@ I am open to junior technology opportunities in Brazil and internationally.
 ## Featured Projects
 
 ### Inventory Management System — TypeScript
+### Smart Industry ERP
 
+Industrial ERP system under development, combining 20 years of experience in Production Planning and Control (PPC) and Procurement with modern Software Engineering practices.
+
+- 17 automated tests
+- 100% product service code coverage
+- Continuous Integration with GitHub Actions
+- Industrial business rule validation
+- Defensive programming
+- Product data modeling
+- Minimum Order Quantity (MOQ)
+- Order Multiple validation
+- Lead Time and Safety Stock validation
+
+**Technologies:** TypeScript, Node.js, Node.js Test Runner, Git, GitHub Actions.
+
+**Planned modules:** MRP, Bill of Materials, Manufacturing Costing, PostgreSQL, REST APIs, Machine Learning and Business Intelligence.
+
+[View Project](https://github.com/Josiani1111/smart-industry-erp)
+
+---
 Inventory management system combining software development with real-world experience in production planning, procurement, and inventory control.
 
 - 35 automated tests
